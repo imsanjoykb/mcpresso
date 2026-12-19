@@ -15,6 +15,7 @@
 .env.local
 .env.production
 manuscript/
+manuscript_revised/
 
 # MCPresso local registry (user-specific, contains generated code)
 .mcpresso/
